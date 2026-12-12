@@ -73,6 +73,19 @@ This is why the landing page marks an index red when the **latest measurement** 
 The 11.85 GB move, sampled every 30 s from `sys.index_resumable_operations`:
 8.4% → 27.7% → 46.4% → 66.8% → 76.1% → 89.7% → 100% (14:12:01 to 14:15:00).
 
+## In-place rebuild and reorganize on RetailLab (CHIEF_LUI\SQL01, 9 to 11 Dec 2026)
+
+From the RetailLab maintenance report: size, page density and fragmentation from a capture taken just before and just after each item.
+
+| Item | Method | Size | Page density | Fragmentation | Time |
+|---|---|---|---|---|---|
+| RebuildDemo.PK_RebuildDemo (ticket CHG-11) | in place, online, resumable | 7.69 → **6.35 GB** | 79.0% → **98.1%** | 40.8% → **0.1%** | 1 min 10 s |
+| RebuildDemo.PK_RebuildDemo (ticket CHG-11) | in place, online, resumable | 7.59 → **6.24 GB** | 78.4% → **98.1%** | 40.8% → **0.0%** | 2 min 6 s |
+| ReorgDemo.PK_ReorgDemo | reorganize | 3.37 → **3.12 GB** | 88.5% → **95.5%** | 20.9% → **0.2%** | 3 min 9 s |
+| Sale.IX_Sale_Basket | in place, resumable | 0.09 → **0.06 GB** | 62.0% → **99.9%** | 71.6% → **0.0%** | 7 s |
+
+Both PK_RebuildDemo rebuilds were resumable and left the index statistic at a 0.9% sample, the same pattern as above.
+
 ## Not yet tested
 
 Return pass (ping-pong back to the original filegroup), the mid-phase headroom pause, restart and failover recovery,
