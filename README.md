@@ -14,7 +14,7 @@
 > what needs work, asks for the change ticket, runs only what you queued inside the maintenance window, and proves the
 > result with numbers measured before and after.
 
-**▶ [Watch the 3-minute walkthrough](media/Index_Command_Center_demo.mp4) · [Open the live demo](https://sql-it-techsolutions.com/index-command-center/demo/) · [Product page](https://sql-it-techsolutions.com/index-command-center/)**
+**▶ [Watch the 3-minute walkthrough](https://sql-it-techsolutions.com/index-command-center/video/) · [Open the live demo](https://sql-it-techsolutions.com/index-command-center/demo/) · [Product page](https://sql-it-techsolutions.com/index-command-center/)**
 
 ## Architecture Overview
 
