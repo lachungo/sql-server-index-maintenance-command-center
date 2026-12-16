@@ -6,19 +6,23 @@
 ![Status](https://img.shields.io/badge/Status-v1-success)
 ![License](https://img.shields.io/badge/License-Source%20Available-lightgrey)
 
-# Index Command Center for SQL Server
+# VLDB Index Command Center for SQL Server
 
 ## Index Maintenance That Measures First, Lets You Choose, and Proves the Result
 
-> Traditional index maintenance runs on a timer and decides for you. Index Command Center measures every index, shows you
+> Traditional index maintenance runs on a timer and decides for you. VLDB Index Command Center measures every index, shows you
 > what needs work, asks for the change ticket, runs only what you queued inside the maintenance window, and proves the
 > result with numbers measured before and after.
 
-**▶ [Watch the 3-minute walkthrough](https://sql-it-techsolutions.com/index-command-center/video/) · [Open the live demo](https://sql-it-techsolutions.com/index-command-center/demo/) · [Product page](https://sql-it-techsolutions.com/index-command-center/)**
+**▶ [Open the live demo](https://sql-it-techsolutions.com/index-command-center/demo/) · [Watch the walkthrough](https://sql-it-techsolutions.com/index-command-center/video/) · [Read the LinkedIn article](https://www.linkedin.com/pulse/your-nightly-index-job-decides-you-one-asks-first-louis-achungo-kceqe/) · [Product page](https://sql-it-techsolutions.com/index-command-center/)**
+
+One of three SQL Server command centers by SQL-IT-Tech Solutions: **VLDB Index Command Center** (this one) · [RCA Toolkit Command Center](https://github.com/lachungo/sql-server-rca-command-center) · [Always On Monitor Command Center](https://github.com/lachungo/sql-server-always-on-command-center) · [Compare all three](https://sql-it-techsolutions.com/command-centers/)
+
+<sub>Earlier name: Index Command Center. The console in some screenshots and in the walkthrough recording still shows it.</sub>
 
 ## Architecture Overview
 
-![Index Command Center for SQL Server: architecture](media/architecture.png)
+![VLDB Index Command Center for SQL Server: architecture](media/architecture.png)
 
 > [!NOTE]
 > **Source available, not open source.** This repository publishes the console, the schema, the report, the health
@@ -43,7 +47,7 @@ what was still missing:
 - Nobody can see, in the moment, what is running, how far it is, or who asked for it
 - Change control wants a ticket on every production change, and an auditor wants proof afterwards
 
-Index Command Center is a complete rebuild, written from scratch, around one idea: **measure first, let a person decide,
+VLDB Index Command Center is a complete rebuild, written from scratch, around one idea: **measure first, let a person decide,
 record everything, and prove the result.**
 
 ---
@@ -141,7 +145,7 @@ before and after, predicted against measured log, phases, events and safety fact
 Ola Hallengren's maintenance solution is one of the most respected SQL Server maintenance frameworks available and remains
 an excellent choice for many environments.
 
-Index Command Center was built as an independent product because VLDB environments under change control also need:
+VLDB Index Command Center was built as an independent product because VLDB environments under change control also need:
 
 - A person choosing what runs, from measured numbers
 - A change ticket on every production change
